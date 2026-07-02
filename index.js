@@ -11,4 +11,8 @@ app.get('/', (req, res) => {
   res.render('index', {haikus: haikus});
 });
 
-app.listen(port);
+if (require.main === module) {
+  app.listen(port);
+}
+
+module.exports = app;
